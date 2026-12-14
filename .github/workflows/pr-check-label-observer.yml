@@ -8,4 +8,4 @@ permissions: {}
 
 jobs:
   observe-labels:
-    uses: Azure/azure-verified-modules-tools/.github/workflows/pr-check-label-observer.yml@4ba5ab579d2a5074236aec42bfd831102fb70ca7
+    uses: Azure/azure-verified-modules-tools/.github/workflows/pr-check-label-observer.yml@d61154016906f5bb6602e1226aea748acda32a8d
